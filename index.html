@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FinnTheDuck — Start</title>
+
+  <!-- Auto-redirect to the prologue -->
+  <meta http-equiv="refresh" content="0; url=firstpage.html" />
+  <link rel="canonical" href="firstpage.html" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <style>
+    :root { --ink:#e6f1ff; --edge:#9feaff; --bg:#050511; }
+    *{ box-sizing:border-box }
+    html,body{ height:100%; margin:0; background:radial-gradient(70% 80% at 50% 50%, #0a0d2a 0%, var(--bg) 60%, #000 100%); color:var(--ink); font-family:"Press Start 2P", monospace; }
+    main{ min-height:100%; display:grid; place-items:center; padding:24px }
+    .card{ width:min(680px,92vw); background:rgba(10,12,30,.9); border:3px solid var(--edge); border-radius:18px; padding:18px 18px 8px; box-shadow:0 20px 60px rgba(124,244,255,.18); text-align:center }
+    h1{ margin:.2rem 0 1rem; font-size:18px; letter-spacing:.5px }
+    p{ margin:.2rem 0 1rem; font-size:12px; opacity:.9 }
+    nav{ display:grid; gap:10px; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); padding:6px 0 10px }
+    a{ display:block; padding:10px 12px; font-size:12px; color:#c8f7ff; text-decoration:none; border:2px solid var(--edge); border-radius:14px; background:#0f1738; box-shadow:0 6px 0 #6ad7eb, 0 0 20px rgba(124,244,255,.25); }
+    a:hover{ transform:translateY(-2px); box-shadow:0 8px 0 #6ad7eb, 0 0 28px rgba(124,244,255,.45) }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card" role="navigation" aria-label="FinnTheDuck pages">
+      <h1>FinnTheDuck</h1>
+      <p>Launching… If you’re not redirected, pick a chapter:</p>
+      <nav>
+        <a href="firstpage.html">Prologue</a>
+        <a href="secondpage.html">Second Page</a>
+        <a href="thirdpage.html">Third Page</a>
+        <a href="fourthpage.html">Fourth Page</a>
+        <a href="fifthpage.html">Fifth Page</a>
+      </nav>
+    </div>
+  </main>
+
+  <!-- JS fallback redirect (in case meta refresh is blocked) -->
+  <script>
+    // Only redirect if we're actually on index.html (prevents loops from other pages)
+    if (!/firstpage\.html$/i.test(location.pathname)) {
+      location.replace('firstpage.html');
+    }
+  </script>
+</body>
+</html>
